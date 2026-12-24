@@ -2,7 +2,7 @@
 
 Analysis of India’s open-ended mutual fund flows, April 2024 – November 2026, using 32 monthly reports from the Association of Mutual Funds in India (AMFI).
 
-[Open the Colab notebook](https://colab.research.google.com/drive/10QsgLrzLxcrStx1TcigyGz9bjA3hjNXG)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/10QsgLrzLxcrStx1TcigyGz9bjA3hjNXG)
 [![Google Docs](https://img.shields.io/badge/Live_Capstone-Google_Docs-00a887?style=flat&logo=googledocs)](https://docs.google.com/document/d/1MMPWcpfEwmQHjb9AS7Pjd48NJlIuZi-5ni1-06f9oA4/edit?usp=sharing)
 
 ## Objectives
