@@ -12,7 +12,8 @@ Analysis of India’s open-ended mutual fund flows, April 2024 – November 2026
 - Present findings through charts and recommendations
 
 ## Dashboard
-![Finance dashboard](finance_dashboard.png)
+![Finance dashboard](dashboard.png)
+![Finance dashboard](portfolio_dashboard_seaborn.png)
 
 ## Key findings
 | Measure | Result |
